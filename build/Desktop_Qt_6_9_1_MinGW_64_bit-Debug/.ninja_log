@@ -1,0 +1,19 @@
+# ninja log v6
+3047	3466	7835020568264416	Game-II.exe	73936a4cee11f9ee
+1612	9234	7835019978763978	CMakeFiles/Game-II.dir/nivel.cpp.obj	815ed68b0c8e6104
+51	1763	7835033677461839	Game-II_autogen/mocs_compilation.cpp	cbf226036d90162c
+51	1763	7835033677461839	Game-II_autogen/timestamp	cbf226036d90162c
+1790	10773	7835033679498058	CMakeFiles/Game-II.dir/gamestatemanager.cpp.obj	35e4f7f17e4fa403
+51	1763	7835033677461839	C:/Users/oscar/Documents/Game-II/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Game-II_autogen/mocs_compilation.cpp	cbf226036d90162c
+51	1763	7835033677461839	C:/Users/oscar/Documents/Game-II/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Game-II_autogen/timestamp	cbf226036d90162c
+1765	10704	7835033679238899	CMakeFiles/Game-II.dir/Game-II_autogen/mocs_compilation.cpp.obj	b1714314d59fea5e
+1817	10359	7835033679755147	CMakeFiles/Game-II.dir/player.cpp.obj	9b57207f8add8ba7
+1808	9787	7835033679676426	CMakeFiles/Game-II.dir/object.cpp.obj	a9fc7e7589b9b8f4
+1781	10014	7835033679414026	CMakeFiles/Game-II.dir/gameenginewindow.cpp.obj	5fd0ad5d882c6076
+1773	9921	7835033679317041	CMakeFiles/Game-II.dir/main.cpp.obj	80fa2f5c7357720b
+47	324	7835035032197347	Game-II_autogen/timestamp	cbf226036d90162c
+47	324	7835035032197347	Game-II_autogen/mocs_compilation.cpp	cbf226036d90162c
+47	324	7835035032197347	C:/Users/oscar/Documents/Game-II/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Game-II_autogen/timestamp	cbf226036d90162c
+47	324	7835035032197347	C:/Users/oscar/Documents/Game-II/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Game-II_autogen/mocs_compilation.cpp	cbf226036d90162c
+325	3496	7835035034996051	CMakeFiles/Game-II.dir/nivel.cpp.obj	815ed68b0c8e6104
+3496	4004	7835035066698695	Game-II.exe	73936a4cee11f9ee
